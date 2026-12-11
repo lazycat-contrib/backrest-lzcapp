@@ -8,8 +8,8 @@ application:
       backend: http://backrest:9898/
 services:
   backrest:
-    # upstream: docker.io/garethgeorge/backrest:v1.15.0
-    image: registry.lazycat.cloud/czyt/garethgeorge/backrest:ffa09f6b853f39d9
+    # upstream: docker.io/garethgeorge/backrest:v1.15.1
+    image: registry.lazycat.cloud/czyt/garethgeorge/backrest:c73b06c92017e1f0
     environment:
       - BACKREST_DATA=/data
       - BACKREST_CONFIG=/config/config.json
